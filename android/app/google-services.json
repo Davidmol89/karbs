@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "285352360156",
+    "project_id": "appkarbs-f40ee",
+    "storage_bucket": "appkarbs-f40ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285352360156:android:6848c41b2da09f1d589c19",
+        "android_client_info": {
+          "package_name": "com.example.karbs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "285352360156-d61d8o67cqpopik3ao7u0ipnmt7jj7ah.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.karbs",
+            "certificate_hash": "1f276727062b8c6ccda7914ae27e62fea3aab6bd"
+          }
+        },
+        {
+          "client_id": "285352360156-sg54905lorrvgjh1032salcrv2897vc7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgxhsvOA-e9VY1FQ1Ta4CVItHHvYeUV6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "285352360156-sg54905lorrvgjh1032salcrv2897vc7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "285352360156-3sjkjqvs01p9ds63hcpslqdjtpqh1idq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.karbs"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
